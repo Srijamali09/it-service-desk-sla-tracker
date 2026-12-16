@@ -1,0 +1,101 @@
+incident_id,incident_state,priority,impact,urgency,category,subcategory,contact_type,assignment_group,reassignment_count,reopen_count,sys_mod_count,opened_at,resolved_at,closed_at,resolution_hours,sla_met
+INC0010266,Closed,2 - High,2 - Medium,1 - High,Category 53,Subcategory 82,Phone,Group 66,1,0,3,2016-03-23 06:49:00,2016-03-23 11:20:00,2016-03-28 11:59:00,4.52,0
+INC0004784,Closed,4 - Low,3 - Low,3 - Low,Category 42,Subcategory 223,Phone,Group 70,0,0,1,2016-03-09 11:01:00,,2016-03-24 18:41:00,,1
+INC0026045,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 123,Phone,Unassigned,0,0,3,2016-05-04 18:03:00,2016-05-04 18:18:00,2016-05-09 19:07:00,0.25,1
+INC0003168,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 24,Subcategory 164,Phone,Group 72,1,0,18,2016-03-07 09:35:00,2016-04-18 10:06:00,2016-04-23 10:07:00,1008.52,0
+INC0018472,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 110,Phone,Group 70,0,0,2,2016-04-13 08:50:00,2016-04-13 09:19:00,2016-04-18 10:07:00,0.48,1
+INC0031671,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 123,Phone,Group 47,0,0,7,2016-05-20 13:45:00,2016-05-30 10:17:00,2016-06-04 11:07:00,236.53,0
+INC0015218,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 39,1,0,5,2016-04-05 08:10:00,2016-04-05 17:37:00,2016-04-10 17:59:00,9.45,1
+INC0031255,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 53,Subcategory 114,Phone,Group 70,2,0,13,2016-05-19 12:25:00,2016-05-31 15:10:00,2016-06-05 15:10:00,290.75,0
+INC0011497,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 135,Phone,Group 46,1,0,5,2016-03-26 13:22:00,2016-03-28 09:54:00,2016-04-02 09:59:00,44.53,1
+INC0027885,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 259,Phone,Group 6,3,0,13,2016-05-10 12:03:00,2016-05-12 15:01:00,2016-05-17 15:07:00,50.97,1
+INC0015356,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 123,Phone,Group 70,0,0,2,2016-04-05 10:02:00,2016-04-05 10:09:00,2016-04-10 10:59:00,0.12,1
+INC0012724,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 174,Phone,Group 29,0,0,2,2016-03-29 17:26:00,2016-03-29 17:40:00,2016-04-03 17:59:00,0.23,1
+INC0016839,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 57,Subcategory 174,Phone,Group 70,0,0,2,2016-04-08 09:29:00,2016-04-08 09:35:00,2016-04-13 09:59:00,0.1,1
+INC0003890,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 24,Subcategory 164,Phone,Group 23,0,0,5,2016-03-08 07:30:00,2016-03-08 10:53:00,2016-03-24 18:41:00,3.38,0
+INC0004791,Closed,4 - Low,3 - Low,3 - Low,Category 9,Subcategory 174,Phone,Group 24,0,0,6,2016-03-09 11:05:00,2016-03-11 08:58:00,2016-03-24 18:51:00,45.88,1
+INC0006934,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 300,Phone,Unassigned,3,0,8,2016-03-14 18:05:00,2016-03-17 10:30:00,2016-03-24 19:00:00,64.42,0
+INC0003090,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 9,Phone,Unassigned,0,0,2,2016-03-07 08:47:00,2016-03-07 09:02:00,2016-03-24 18:40:00,0.25,0
+INC0012737,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 57,Subcategory 270,Phone,Group 34,0,0,27,2016-03-29 17:56:00,2016-06-09 14:12:00,2016-06-14 15:07:00,1724.27,0
+INC0020960,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 20,Subcategory 174,Phone,Unassigned,1,0,5,2016-04-19 14:17:00,2016-04-21 09:48:00,2016-04-26 10:07:00,43.52,1
+INC0010300,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 61,Subcategory 36,Phone,Group 20,6,0,14,2016-03-23 08:31:00,2016-04-11 17:50:00,2016-04-16 18:07:00,465.32,0
+INC0014796,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 13,Subcategory 302,Phone,Group 23,3,0,8,2016-04-04 11:08:00,2016-04-04 15:14:00,2016-04-09 15:59:00,4.1,1
+INC0010933,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Unassigned,1,0,2,2016-03-24 10:10:00,2016-03-24 13:59:00,2016-03-29 14:59:00,3.82,1
+INC0015044,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 252,Phone,Unassigned,3,0,10,2016-04-04 16:18:00,2016-04-07 13:59:00,2016-04-12 14:59:00,69.68,1
+INC0011474,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 51,Subcategory 174,Phone,Group 64,0,0,2,2016-03-26 10:42:00,2016-03-26 10:44:00,2016-03-31 10:59:00,0.03,1
+INC0016460,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 174,Phone,Group 25,0,0,4,2016-04-07 10:47:00,2016-04-07 14:09:00,2016-04-12 14:59:00,3.37,1
+INC0012250,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 20,Subcategory 174,Phone,Group 70,0,0,6,2016-03-29 00:52:00,2016-03-29 10:47:00,2016-04-03 10:59:00,9.92,1
+INC0003663,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 53,Subcategory 219,Phone,Group 31,0,1,22,2016-03-07 14:55:00,2016-04-12 09:12:00,2016-04-17 10:07:00,858.28,0
+INC0008562,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 285,Phone,Group 48,1,0,6,2016-03-18 08:31:00,2016-03-29 08:49:00,2016-04-03 08:59:00,264.3,0
+INC0022888,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,1,2016-04-26 16:04:00,,2016-05-01 16:10:00,,1
+INC0008109,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 24,Subcategory 174,Phone,Group 24,0,0,1,2016-03-17 08:57:00,2016-03-17 08:59:00,2016-03-24 19:01:00,0.03,1
+INC0012934,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 53,Subcategory 174,Phone,Group 23,1,0,4,2016-03-30 10:11:00,2016-03-30 12:02:00,2016-04-04 12:59:00,1.85,1
+INC0025407,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 174,Phone,Group 25,0,0,2,2016-05-03 12:39:00,2016-05-03 15:26:00,2016-05-08 16:07:00,2.78,1
+INC0025763,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Group 25,1,0,5,2016-05-04 10:33:00,2016-05-04 18:00:00,2016-05-09 18:07:00,7.45,1
+INC0033965,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Group 70,1,0,5,2016-05-30 17:55:00,2016-06-02 14:24:00,2016-06-07 15:07:00,68.48,1
+INC0013797,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 248,Phone,Group 57,0,0,10,2016-04-01 07:31:00,2016-04-18 09:46:00,2016-04-23 10:07:00,410.25,0
+INC0028806,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Group 72,1,0,4,2016-05-12 12:43:00,2016-05-12 15:10:00,2016-05-17 16:07:00,2.45,1
+INC0001695,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 40,Subcategory 215,Phone,Group 29,6,0,14,2016-03-03 09:41:00,2016-03-11 12:47:00,2016-03-24 18:50:00,195.1,0
+INC0008684,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 61,Subcategory 36,Phone,Group 73,3,0,6,2016-03-18 10:37:00,2016-03-22 16:40:00,2016-03-27 16:59:00,102.05,1
+INC0028354,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 245,Phone,Group 21,3,0,36,2016-05-11 11:18:00,2016-07-07 10:01:00,2016-07-12 10:07:00,1366.72,0
+INC0015824,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 150,Phone,Group 10,0,0,14,2016-04-06 09:42:00,2016-05-11 16:38:00,2016-05-16 17:07:00,846.93,0
+INC0005623,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 251,Phone,Group 22,0,0,25,2016-03-10 17:47:00,2016-05-19 16:31:00,2016-05-24 17:07:00,1678.73,0
+INC0034011,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 70,0,0,2,2016-05-31 03:39:00,2016-05-31 04:38:00,2016-06-05 05:07:00,0.98,1
+INC0008102,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 9,Phone,Unassigned,1,0,4,2016-03-17 08:50:00,2016-03-18 08:59:00,2016-03-24 19:01:00,24.15,1
+INC0020088,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Group 72,7,0,15,2016-04-17 09:40:00,2016-05-02 11:33:00,2016-05-07 12:07:00,361.88,0
+INC0027352,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 174,Phone,Group 70,3,0,6,2016-05-09 09:55:00,2016-06-03 16:26:00,2016-06-08 17:07:00,606.52,0
+INC0006078,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 61,Subcategory 164,Phone,Group 73,2,0,9,2016-03-11 14:29:00,2016-03-23 08:31:00,2016-03-28 08:59:00,282.03,0
+INC0013354,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 300,Phone,Group 33,4,0,11,2016-03-31 08:52:00,2016-04-07 14:23:00,2016-04-12 14:59:00,173.52,0
+INC0013488,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,1,2016-03-31 11:47:00,,2016-04-05 12:59:00,,1
+INC0018616,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 53,Subcategory 13,Phone,Group 25,2,0,8,2016-04-13 11:33:00,2016-04-14 09:44:00,2016-04-19 10:07:00,22.18,1
+INC0004351,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 164,Phone,Group 70,5,0,19,2016-03-08 14:31:00,2016-03-21 15:19:00,2016-03-26 15:59:00,312.8,0
+INC0015085,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 258,Phone,Group 6,0,0,4,2016-04-04 17:12:00,2016-04-05 11:20:00,2016-04-10 11:59:00,18.13,1
+INC0018291,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 174,Phone,Group 23,0,0,1,2016-04-12 15:53:00,2016-04-12 15:54:00,2016-04-17 16:07:00,0.02,1
+INC0017342,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 51,Subcategory 174,Phone,Group 64,0,0,3,2016-04-11 06:52:00,2016-04-11 07:05:00,2016-04-16 07:07:00,0.22,1
+INC0013087,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 174,Phone,Group 28,0,0,9,2016-03-30 14:19:00,2016-04-07 10:42:00,2016-04-12 10:59:00,188.38,0
+INC0029137,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,2,2016-05-13 09:30:00,2016-05-13 09:39:00,2016-05-18 10:07:00,0.15,1
+INC0013828,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 40,Subcategory 44,Phone,Group 70,0,0,1,2016-04-01 08:36:00,,2016-04-06 08:59:00,,1
+INC0029727,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,2,2016-05-16 09:54:00,2016-05-16 09:56:00,2016-05-21 10:07:00,0.03,1
+INC0030544,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 70,0,0,2,2016-05-17 22:22:00,2016-05-17 22:54:00,2016-05-22 23:07:00,0.53,1
+INC0022219,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 51,Subcategory 174,Phone,Group 64,0,0,3,2016-04-25 10:51:00,2016-04-25 10:56:00,2016-04-30 11:07:00,0.08,1
+INC0021194,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 300,Phone,Group 20,1,0,12,2016-04-20 09:15:00,2016-04-28 09:54:00,2016-05-03 10:07:00,192.65,0
+INC0010455,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 24,Subcategory 174,Phone,Group 23,0,0,4,2016-03-23 10:59:00,2016-03-23 11:17:00,2016-03-28 11:59:00,0.3,1
+INC0021780,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 61,Subcategory 36,Phone,Group 73,0,0,12,2016-04-22 08:22:00,2016-05-09 10:10:00,2016-05-14 11:07:00,409.8,0
+INC0013683,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 61,Subcategory 174,Phone,Group 73,9,0,17,2016-03-31 16:48:00,2016-04-12 11:08:00,2016-04-17 11:10:00,282.33,0
+INC0011679,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 70,0,0,1,2016-03-28 08:46:00,,2016-04-02 08:59:00,,1
+INC0019580,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 9,Phone,Group 70,0,0,3,2016-04-15 10:35:00,2016-04-15 15:17:00,2016-04-20 16:07:00,4.7,1
+INC0024631,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 164,Phone,Group 24,0,0,3,2016-05-02 08:17:00,2016-05-02 16:07:00,2016-05-07 16:10:00,7.83,1
+INC0032110,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,3,2016-05-23 10:33:00,2016-05-23 12:05:00,2016-05-28 12:07:00,1.53,1
+INC0033878,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 174,Phone,Group 70,0,0,3,2016-05-30 15:02:00,2016-05-30 15:05:00,2016-06-04 15:07:00,0.05,1
+INC0017074,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 70,0,0,2,2016-04-08 15:03:00,2016-04-08 15:17:00,2016-04-13 15:59:00,0.23,1
+INC0015027,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 24,Subcategory 174,Phone,Group 23,1,0,9,2016-04-04 15:54:00,2016-04-07 16:01:00,2016-04-12 16:59:00,72.12,1
+INC0013302,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 70,2,0,7,2016-03-31 07:00:00,2016-04-01 13:26:00,2016-04-06 13:59:00,30.43,1
+INC0012629,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 260,Phone,Group 3,4,0,10,2016-03-29 14:59:00,2016-04-11 17:24:00,2016-04-16 18:07:00,314.42,0
+INC0007066,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Group 72,2,0,15,2016-03-15 09:08:00,2016-04-11 16:09:00,2016-04-16 16:10:00,655.02,0
+INC0018432,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 57,Subcategory 170,Phone,Group 65,0,0,4,2016-04-13 07:57:00,2016-04-13 14:21:00,2016-04-18 15:07:00,6.4,1
+INC0009957,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 20,Subcategory 125,Phone,Group 70,0,0,4,2016-03-22 11:25:00,2016-03-23 22:47:00,2016-03-28 22:59:00,35.37,1
+INC0098310,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 54,Subcategory 177,Self service,Group 12,0,0,3,2016-12-19 08:25:00,2016-12-21 15:03:00,2016-12-26 15:07:00,54.63,1
+INC0008654,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 57,Subcategory 174,Phone,Unassigned,0,0,6,2016-03-18 10:07:00,2016-03-29 15:45:00,2016-04-03 15:59:00,269.63,0
+INC0006891,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 285,Phone,Group 46,1,0,4,2016-03-14 16:40:00,2016-03-15 09:51:00,2016-03-24 19:00:00,17.18,0
+INC0023893,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 23,Subcategory 174,Phone,Unassigned,1,0,2,2016-04-28 17:09:00,2016-04-28 17:34:00,2016-05-03 18:07:00,0.42,1
+INC0005297,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 174,Phone,Group 70,0,0,3,2016-03-10 10:34:00,2016-03-10 11:43:00,2016-03-24 18:51:00,1.15,0
+INC0022608,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 174,Phone,Group 70,3,0,7,2016-04-26 08:47:00,2016-04-29 13:12:00,2016-05-04 14:07:00,76.42,1
+INC0010488,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 51,Subcategory 174,Phone,Group 64,0,0,4,2016-03-23 11:30:00,2016-03-23 11:39:00,2016-03-28 11:59:00,0.15,1
+INC0007391,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 23,2,0,8,2016-03-15 15:39:00,2016-03-17 10:58:00,2016-03-24 19:01:00,43.32,0
+INC0004787,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 174,Phone,Unassigned,1,0,10,2016-03-09 11:02:00,2016-03-22 08:35:00,2016-03-27 08:59:00,309.55,0
+INC0032450,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 28,Subcategory 174,Phone,Group 24,8,2,43,2016-05-24 08:43:00,2016-06-24 16:09:00,2016-06-29 16:10:00,751.43,0
+INC0033061,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 135,Phone,Group 70,0,0,2,2016-05-25 14:43:00,2016-05-25 15:51:00,2016-05-30 16:07:00,1.13,1
+INC0026007,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 275,Phone,Group 30,1,0,3,2016-05-04 16:34:00,2016-05-04 17:54:00,2016-05-09 18:07:00,1.33,1
+INC0000596,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 26,Subcategory 175,Phone,Group 24,2,0,6,2016-03-01 10:16:00,2016-03-02 08:40:00,2016-03-07 09:00:00,22.4,1
+INC0000914,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 53,Subcategory 117,Phone,Group 25,1,0,6,2016-03-01 19:59:00,2016-03-08 13:34:00,2016-03-24 18:40:00,161.58,0
+INC0031871,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 20,Subcategory 174,Phone,Group 70,0,0,2,2016-05-21 20:44:00,2016-05-21 20:59:00,2016-05-26 21:07:00,0.25,1
+INC0001401,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 115,Phone,Group 31,2,0,91,2016-03-02 15:08:00,2016-11-09 15:53:00,2016-11-14 16:00:00,6048.75,0
+INC0011830,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 42,Subcategory 223,Phone,Group 39,1,0,5,2016-03-28 10:32:00,2016-03-28 18:28:00,2016-04-02 18:59:00,7.93,1
+INC0029062,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 9,Phone,Group 70,0,0,2,2016-05-13 05:20:00,2016-05-13 05:22:00,2016-05-18 06:07:00,0.03,1
+INC0026370,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 32,Subcategory 9,Phone,Group 70,0,0,2,2016-05-05 12:05:00,2016-05-05 12:29:00,2016-05-10 13:07:00,0.4,1
+INC0017487,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 174,Phone,Unassigned,1,0,3,2016-04-11 09:59:00,2016-04-11 10:13:00,2016-04-16 11:07:00,0.23,1
+INC0010624,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 37,Subcategory 135,Phone,Group 46,0,0,5,2016-03-23 15:08:00,2016-03-28 09:58:00,2016-04-02 09:59:00,114.83,0
+INC0010844,Closed,4 - Low,3 - Low,3 - Low,Category 37,Subcategory 135,Phone,Group 70,0,0,2,2016-03-24 08:40:00,2016-03-24 09:41:00,2016-03-29 09:59:00,1.02,1
+INC0015812,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 9,Subcategory 174,Phone,Group 70,0,0,3,2016-04-06 09:28:00,2016-04-06 10:11:00,2016-04-11 10:59:00,0.72,1
+INC0008721,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 46,Subcategory 223,Phone,Group 64,0,0,1,2016-03-18 11:11:00,2016-03-18 11:35:00,2016-03-24 19:02:00,0.4,1
+INC0027351,Closed,3 - Moderate,2 - Medium,2 - Medium,Category 20,Subcategory 103,Phone,Group 70,0,0,2,2016-05-09 09:55:00,2016-05-09 10:11:00,2016-05-14 11:07:00,0.27,1
